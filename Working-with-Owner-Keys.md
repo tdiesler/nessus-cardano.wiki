@@ -78,7 +78,7 @@ $ mkdir -p ~/cardano/keys/xmas
 $ mkdir -p ~/cardano/scratch
 ```
 
-### Generate a Payment key pair
+### Generate a Payment Key Pair
 
 ```
 $ cardano-cli address key-gen \
@@ -86,7 +86,7 @@ $ cardano-cli address key-gen \
     --signing-key-file /var/cardano/local/keys/xmas/payment.skey
 ```
 
-### Generate a Payment address
+### Generate a Payment Address
 
 ```    
 $ cardano-cli address build \
@@ -95,7 +95,7 @@ $ cardano-cli address build \
     --out-file /var/cardano/local/keys/xmas/payment.addr
 ```
 
-### Securely store these Payment keys
+### Securely store these Payment Keys
 
 This payment address and associated keys could be used in two ways
 
@@ -120,7 +120,7 @@ Verify password: ***
 
 Make sure you enter a strong password, which [Keeper](https://keepersecurity.com) can generate for you. Then, store the `cardano-xmas-keys.zip` file together with the password in a Keeper record. Should this payment address ever contain a significant amount of ADA, you would not want to loose this archive nor forget its associated password.
 
-### Send a little ADA to this Payment address
+### Send a little ADA to this Payment Address
 
 Before we can proceed, we need a little ADA to pay for transaction fees. 
 
