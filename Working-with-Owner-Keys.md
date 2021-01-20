@@ -131,7 +131,7 @@ $ echo "${PAYMENT_ADDR}"
 
 Send as little as 2 ADA from your Daedalus Wallet to that payment address.
 
-You can query the network like this ...
+You can now repeatedly check this address until your ADA arrives.
 
 ```
 $ cardano-cli query utxo \
