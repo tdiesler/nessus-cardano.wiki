@@ -81,13 +81,11 @@ $ cardano-cli query stake-address-info \
     --allegra-era \
     --address ${STAKE_ADDR}
 
-[
     {
         "address": "stake1u99kutg86swlzyvzvqquqmmu5v6gs22jdfngh6pld5d75yssvx8gv",
         "delegation": "pool1n6qqnvjfzskcq9zdld5pnp8q3ktd28pqsh5tkmvarqcayr76puv",
         "rewardAccountBalance": 562766989
     }
-]
 ```
 ## 6. Sending ADA
 
