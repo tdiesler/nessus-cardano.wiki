@@ -53,11 +53,31 @@ $ alias cardano-cli="docker run -it --rm \
 
 ## 4. Generating an New Address
 
-TBD
+WIP - Don't do this just yet.
+
+```
+$ mkdir -p ~/cardano/keys/owner
+$ mkdir -p ~/cardano/scratch
+
+# Payment key pair
+$ cardano-cli address key-gen \
+    --verification-key-file /var/cardano/local/keys/owner/payment.vkey \
+    --signing-key-file /var/cardano/local/keys/owner/payment.skey
+    
+# Payment address
+cardano-cli address build \
+    --payment-verification-key-file /var/cardano/local/keys/owner/payment.vkey \
+    --out-file /var/cardano/local/keys/owner/payment.addr \
+    --mainnet
+    
+$ PAYMENT_ADDR=`cat cardano/keys/owner/payment.addr`
+$ echo "${PAYMENT_ADDR}"
+```
+
 
 ## 5. Withdrawing Rewards
 
-WIP
+WIP - Don't do this just yet.
 
 Lets assume we have our keys securely stored in an encrypted archive called `cardano-owner-keys.zip`. 
 From that archive we extract the `stake.*` keys like this ...
