@@ -27,7 +27,7 @@ $ docker run --detach \
 $ docker logs -f relay
 ```
 
-The `docker logs` command follows the console output of a running container. You should see block data coming in and the tip counting up to > 19.000.000 - this will take a while. You can get out of that log process with `Ctrl+C`. You can also close the Terminal screen and come back to it later.
+The `docker logs` command follows the console output of a running container. You should see block data coming in and the tip counting up to > 19.000.000 - this will take a while. You can get out of that log process with `Ctrl+C`. You can also close the Terminal window and come back to it later.
 
 For a quick check whether your container is still running, do ...
 
