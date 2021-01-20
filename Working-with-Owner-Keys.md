@@ -27,7 +27,16 @@ $ docker run --detach \
 $ docker logs -f relay
 ```
 
-The `docker logs` follows the console output of the relay. You should see block data coming in and the tip counting up to > 19.000.000. This will take a while.
+The `docker logs` command follows the console output of a running container. You should see block data coming in and the tip counting up to > 19.000.000. This will take a while. With `Ctrl+C` you can get out of that log process. You can also close the Terminal screen and come back to it later.
+
+for a quick check whether your container is still running, do ...
+
+```
+$ docker ps
+
+CONTAINER ID   IMAGE                          COMMAND                  CREATED       STATUS       PORTS                    NAMES
+461a62f60236   nessusio/cardano:1.24.2-rev7   "/opt/cardano/entryp…"   2 hours ago   Up 2 hours   0.0.0.0:3001->3001/tcp   relay
+```
 
 Details about the nessusio/cardano image are [here](https://hub.docker.com/r/nessusio/cardano).
 
