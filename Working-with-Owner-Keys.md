@@ -20,11 +20,14 @@ Now, lets start a Cardano Relay Node like this ...
 $ docker run --detach \
     --name=relay \
     -p 3001:3001 \
+    -e CARDANO_UPDATE_TOPOLOGY=true \
     -v shelley-data:/opt/cardano/data \
     nessusio/cardano run
 
 $ docker logs -f relay
 ```
+
+The `docker logs` follows the console output of the relay. You should see block data coming in and the tip counting up to > 19.000.000. This will take a while.
 
 Details about the nessusio/cardano image are [here](https://hub.docker.com/r/nessusio/cardano).
 
