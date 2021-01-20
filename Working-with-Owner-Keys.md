@@ -8,7 +8,8 @@ When done, open a Terminal and type ...
 $ docker run --rm centos echo "Hello Cardano"
 ```
 
-This should download the [centos](https://hub.docker.com/_/centos/) image and echo "Hello Cardano". When you see this, your Docker environment is working and we can continue with running a node. 
+This should download the [centos](https://hub.docker.com/_/centos/) image and echo "Hello Cardano". 
+When you see this, your Docker environment is working and we can continue with running a node. 
 
 ## 2. Running a Node
 
