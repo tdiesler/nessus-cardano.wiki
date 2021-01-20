@@ -38,7 +38,7 @@ CONTAINER ID   IMAGE                          COMMAND                  CREATED  
 461a62f60236   nessusio/cardano:1.24.2-rev7   "/opt/cardano/entryp…"   2 hours ago   Up 2 hours   0.0.0.0:3001->3001/tcp   relay
 ```
 
-Details about the nessusio/cardano image are [here](https://hub.docker.com/r/nessusio/cardano).
+Details about the [nessusio/cardano](https://github.com/tdiesler/nessus-cardano) image are [here](https://hub.docker.com/r/nessusio/cardano).
 
 ## 3. CLI First Steps
 
