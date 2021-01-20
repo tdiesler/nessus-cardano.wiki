@@ -55,21 +55,30 @@ $ alias cardano-cli="docker run -it --rm \
 
 WIP - Don't do this just yet.
 
+### Create a few output directories 
+
 ```
 $ mkdir -p ~/cardano/keys/owner
 $ mkdir -p ~/cardano/scratch
+```
 
-# Payment key pair
+### Generate a Payment key pair
+
+```
 $ cardano-cli address key-gen \
     --verification-key-file /var/cardano/local/keys/owner/payment.vkey \
     --signing-key-file /var/cardano/local/keys/owner/payment.skey
-    
-# Payment address
-cardano-cli address build \
+```
+### Generate a Payment address
+
+```    
+$ cardano-cli address build \
     --payment-verification-key-file /var/cardano/local/keys/owner/payment.vkey \
     --out-file /var/cardano/local/keys/owner/payment.addr \
     --mainnet
-    
+```
+
+```    
 $ PAYMENT_ADDR=`cat cardano/keys/owner/payment.addr`
 $ echo "${PAYMENT_ADDR}"
 ```
