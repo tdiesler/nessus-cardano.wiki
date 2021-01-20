@@ -12,9 +12,7 @@ This should download the [centos](https://hub.docker.com/_/centos/) image and ec
 
 ## 2. Running a Node
 
-Now lets start the Cardano Relay node. Details about the nessusio/cardano image are [here](https://hub.docker.com/r/nessusio/cardano).
-
-For now, lets just run the image like this ...
+Now lets start the Cardano Relay node like this ...
 
 ```
 $ docker run --detach \
@@ -25,6 +23,8 @@ $ docker run --detach \
 
 $ docker logs -f relay
 ```
+
+Details about the nessusio/cardano image are [here](https://hub.docker.com/r/nessusio/cardano).
 
 ## 3. CLI First Steps
 
