@@ -11,7 +11,7 @@ Hello Cardano
 
 ## 2. Running a Node
 
-Now lets start the Cardano relay node.
+Now lets start the Cardano Relay node.
 
 ```
 $ docker run --detach \
