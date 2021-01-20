@@ -6,7 +6,6 @@ When done, open a Terminal and type ...
 
 ```bash
 $ docker run --rm centos echo "Hello Cardano"
-Hello Cardano
 ```
 
 ## 2. Running a Node
