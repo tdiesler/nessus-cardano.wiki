@@ -120,6 +120,28 @@ Verify password: ***
 
 Make sure you enter a strong password, which [Keeper](https://keepersecurity.com) can generate for you. Then, store the `cardano-xmas-keys.zip` file together with the password in a Keeper record. Should this payment address ever contain a significant amount of ADA, you would not want to loose this archive nor forget its associated password.
 
+### Send a little ADA to this Payment address
+
+Before we can proceed, we need a little ADA to pay for transaction fees. 
+
+```
+$ PAYMENT_ADDR=`cat cardano/keys/xmas/payment.addr`
+$ echo "${PAYMENT_ADDR}"
+```
+
+Send as little as 2 ADA from your Daedalus Wallet to that payment address.
+
+You can query the network like this ...
+
+```
+$ cardano-cli query utxo \
+    --address ${PAYMENT_ADDR} \
+    --allegra-era \
+    --mainnet  
+```
+
+Note, that this will only work when your Relay Node is fully synced.
+
 ## 5. Withdrawing Rewards
 
 WIP - Don't do this just yet.
