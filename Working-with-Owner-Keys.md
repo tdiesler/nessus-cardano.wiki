@@ -1,6 +1,6 @@
 ## 1. Installing Docker
 
-Installing Docker on a Mac is easy. Simply follow the install instructions for [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac/).
+Installing Docker on a Mac is easy. For this tutorial we use [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-mac/).
 
 When done, start a Terminal and type ...
 
