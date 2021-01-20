@@ -8,6 +8,8 @@ When done, open a Terminal and type ...
 $ docker run --rm centos echo "Hello Cardano"
 ```
 
+This should download the CentOS image and echo "Hello Cardano". When you see this, your Docker environment is working and we can run the image that we actually want to use. 
+
 ## 2. Running a Node
 
 Now lets start the Cardano Relay node.
