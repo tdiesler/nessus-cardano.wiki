@@ -36,11 +36,12 @@ TBD
 
 TBD
 
-## 5. Sending ADA
+## 5. Withdrawing Rewards
 
 TBD
 
-## 6. Withdrawing Rewards
+## 6. Sending ADA
 
 TBD
+
 
