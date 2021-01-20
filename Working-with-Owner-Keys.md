@@ -24,15 +24,15 @@ $ docker run --detach \
 $ docker logs -f relay
 ```
 
-## CLI First Steps
+## 3. CLI First Steps
 
 TBD
 
-## Generating an New Address
+## 4. Generating an New Address
 
 TBD
 
-## Sending ADA
+## 5. Sending ADA
 
 TBD
 
