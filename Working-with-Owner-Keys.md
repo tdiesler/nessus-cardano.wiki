@@ -42,7 +42,7 @@ Details about the [nessusio/cardano](https://github.com/tdiesler/nessus-cardano)
 
 ## 3. CLI First Steps
 
-WIP
+WIP - Don't do this just yet.
 
 ```
 $ alias cardano-cli="docker run -it --rm \
