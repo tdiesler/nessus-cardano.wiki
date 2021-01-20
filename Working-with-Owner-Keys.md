@@ -12,7 +12,7 @@ This should download the [centos](https://hub.docker.com/_/centos/) image and ec
 
 ## 2. Running a Node
 
-Now lets start the Cardano Relay node like this ...
+Now, lets start the Cardano Relay node like this ...
 
 ```
 $ docker run --detach \
