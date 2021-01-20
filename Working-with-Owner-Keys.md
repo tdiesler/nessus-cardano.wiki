@@ -42,6 +42,8 @@ Details about the [nessusio/cardano](https://github.com/tdiesler/nessus-cardano)
 
 ## 3. CLI First Steps
 
+WIP
+
 ```
 $ alias cardano-cli="docker run -it --rm \
   -v ~/cardano:/var/cardano/local \
@@ -54,6 +56,8 @@ $ alias cardano-cli="docker run -it --rm \
 TBD
 
 ## 5. Withdrawing Rewards
+
+WIP
 
 Lets assume we have our keys securely stored in an encrypted archive called `cardano-owner-keys.zip`. 
 From that archive we extract the stake.* keys like this ...
