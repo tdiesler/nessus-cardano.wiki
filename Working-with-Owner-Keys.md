@@ -60,7 +60,7 @@ TBD
 WIP
 
 Lets assume we have our keys securely stored in an encrypted archive called `cardano-owner-keys.zip`. 
-From that archive we extract the stake.* keys like this ...
+From that archive we extract the `stake.*` keys like this ...
 
 ```
 $ unzip cardano-owner-keys.zip **/stake.*
