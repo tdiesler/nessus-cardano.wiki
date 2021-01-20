@@ -102,7 +102,7 @@ Verify password: ***
   adding: home/pi/cardano/keys/xmas/payment.addr (stored 0%)
 ```
 
-Make sure you enter a strong password, which [Keeper](https://keepersecurity.com) can generate for you. Then store the `cardano-xmas-keys.zip` together with the password in a Keeper record. Should this payment address ever contain a significant amount of ADA, you would not want to loose this archive nor forget its associated password.
+Make sure you enter a strong password, which [Keeper](https://keepersecurity.com) can generate for you. Then, store the `cardano-xmas-keys.zip` file together with the password in a Keeper record. Should this payment address ever contain a significant amount of ADA, you would not want to loose this archive nor forget its associated password.
 
 ## 5. Withdrawing Rewards
 
