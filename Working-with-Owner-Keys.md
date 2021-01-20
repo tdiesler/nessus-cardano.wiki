@@ -58,7 +58,7 @@ WIP - Don't do this just yet.
 ### Create a few output directories 
 
 ```
-$ mkdir -p ~/cardano/keys/owner
+$ mkdir -p ~/cardano/keys/xmas
 $ mkdir -p ~/cardano/scratch
 ```
 
@@ -66,23 +66,43 @@ $ mkdir -p ~/cardano/scratch
 
 ```
 $ cardano-cli address key-gen \
-    --verification-key-file /var/cardano/local/keys/owner/payment.vkey \
-    --signing-key-file /var/cardano/local/keys/owner/payment.skey
+    --verification-key-file /var/cardano/local/keys/xmas/payment.vkey \
+    --signing-key-file /var/cardano/local/keys/xmas/payment.skey
 ```
+
 ### Generate a Payment address
 
 ```    
 $ cardano-cli address build \
-    --payment-verification-key-file /var/cardano/local/keys/owner/payment.vkey \
-    --out-file /var/cardano/local/keys/owner/payment.addr \
-    --mainnet
+    --mainnet \
+    --payment-verification-key-file /var/cardano/local/keys/xmas/payment.vkey \
+    --out-file /var/cardano/local/keys/xmas/payment.addr
 ```
 
-```    
-$ PAYMENT_ADDR=`cat cardano/keys/owner/payment.addr`
-$ echo "${PAYMENT_ADDR}"
+### Securely store these Payment keys
+
+This payment address and associated keys could be used in two ways
+
+1. We use it only once as an intermediary address 
+2. We reuse this address when we want to withdraw again
+
+For this tutorial we choose the latter option so we can demonstrate how to securely store these generated keys.
+
+```
+# Change the owner for 
+sudo chown -R $USER.$USER ~/cardano/keys/xmas
+
+$ zip -re cardano-xmas-keys.zip ~/cardano/keys/xmas
+
+Enter password: ***
+Verify password: ***
+  adding: home/pi/cardano/keys/xmas/ (stored 0%)
+  adding: home/pi/cardano/keys/xmas/payment.skey (deflated 22%)
+  adding: home/pi/cardano/keys/xmas/payment.vkey (deflated 26%)
+  adding: home/pi/cardano/keys/xmas/payment.addr (stored 0%)
 ```
 
+Make sure you enter a strong password, which [Keeper](https://keepersecurity.com) can generate for you. Then store the `cardano-xmas-keys.zip` together with the password in a Keeper record. Should this payment address ever contain a significant amount of ADA, you would not want to loose this archive nor forget its associated password.
 
 ## 5. Withdrawing Rewards
 
@@ -103,7 +123,8 @@ $ unzip cardano-owner-keys.zip **/stake.*
 
 ```
 $ STAKE_ADDR=`cat cardano/keys/owner/stake.addr`
-$ echo "${STAKE_ADDR}"
+$ PAYMENT_ADDR=`cat cardano/keys/owner/payment.addr`
+$ echo "${STAKE_ADDR} => ${PAYMENT_ADDR}"
 
 $ cardano-cli query stake-address-info \
     --mainnet \
