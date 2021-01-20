@@ -142,6 +142,8 @@ $ cardano-cli query utxo \
 
 Note, that this will only work when your Relay Node is fully synced.
 
+When your ADA has arrived, we can continue with withdrawing rewards.
+
 ## 5. Withdrawing Rewards
 
 WIP - Don't do this just yet.
