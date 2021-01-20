@@ -42,7 +42,12 @@ Details about the [nessusio/cardano](https://github.com/tdiesler/nessus-cardano)
 
 ## 3. CLI First Steps
 
-TBD
+```
+$ alias cardano-cli="docker run -it --rm \
+  -v ~/cardano:/var/cardano/local \
+  -v /mnt/disks/data00:/opt/cardano/data \
+  nessusio/cardano cardano-cli"
+```
 
 ## 4. Generating an New Address
 
@@ -50,8 +55,36 @@ TBD
 
 ## 5. Withdrawing Rewards
 
-TBD
+Lets assume we have our keys securely stored in an encrypted archive called `cardano-owner-keys.zip`. 
+From that archive we extract the stake.* keys like this ...
 
+```
+$ unzip cardano-owner-keys.zip **/stake.*
+
+ extracting: cardano/keys/owner/stake.addr
+  inflating: cardano/keys/owner/stake.skey
+  inflating: cardano/keys/owner/stake.vkey
+```
+
+### Get the transaction hash and index of the UTXO to spend
+
+```
+$ STAKE_ADDR=`cat cardano/keys/owner/stake.addr`
+$ echo "${STAKE_ADDR}"
+
+$ cardano-cli query stake-address-info \
+    --mainnet \
+    --allegra-era \
+    --address ${STAKE_ADDR}
+
+[
+    {
+        "address": "stake1u99kutg86swlzyvzvqquqmmu5v6gs22jdfngh6pld5d75yssvx8gv",
+        "delegation": "pool1n6qqnvjfzskcq9zdld5pnp8q3ktd28pqsh5tkmvarqcayr76puv",
+        "rewardAccountBalance": 562766989
+    }
+]
+```
 ## 6. Sending ADA
 
 TBD
