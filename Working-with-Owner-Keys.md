@@ -47,7 +47,7 @@ WIP
 ```
 $ alias cardano-cli="docker run -it --rm \
   -v ~/cardano:/var/cardano/local \
-  -v /mnt/disks/data00:/opt/cardano/data \
+  -v shelley-data:/opt/cardano/data \
   nessusio/cardano cardano-cli"
 ```
 
@@ -70,7 +70,7 @@ $ unzip cardano-owner-keys.zip **/stake.*
   inflating: cardano/keys/owner/stake.vkey
 ```
 
-### Get the transaction hash and index of the UTXO to spend
+### Get the reward account balance
 
 ```
 $ STAKE_ADDR=`cat cardano/keys/owner/stake.addr`
