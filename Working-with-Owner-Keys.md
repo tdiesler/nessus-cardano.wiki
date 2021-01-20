@@ -89,8 +89,8 @@ This payment address and associated keys could be used in two ways
 For this tutorial we choose the latter option so we can demonstrate how to securely store these generated keys.
 
 ```
-# Change the owner for 
-sudo chown -R $USER.$USER ~/cardano/keys/xmas
+# Change the owner of the generated files 
+$ sudo chown -R $USER.$USER ~/cardano/keys/xmas
 
 $ zip -re cardano-xmas-keys.zip ~/cardano/keys/xmas
 
