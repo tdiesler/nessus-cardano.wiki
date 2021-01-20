@@ -42,7 +42,9 @@ Details about the [nessusio/cardano](https://github.com/tdiesler/nessus-cardano)
 
 ## 3. CLI First Steps
 
-WIP - Don't do this just yet.
+In a minute, we are going to run `cardano-cli` and to save us a lot of headache, complexities and confusion we define a simple alias for that. At this point of our journey, we don't actually need to understand the intricate details of how all this works - we can revisit this later if we want to.
+
+### Define the cardano-cli alias
 
 ```
 $ alias cardano-cli="docker run -it --rm \
@@ -51,9 +53,23 @@ $ alias cardano-cli="docker run -it --rm \
   nessusio/cardano cardano-cli"
 ```
 
+### Getting the current Slot Number
+
+```
+$ cardano-cli query tip --mainnet
+
+{
+    "blockNo": 5235384,
+    "headerHash": "99c4b81754b0e7dbdc1af1e4381ffbe47472846f892b4751a6112f452e652d32",
+    "slotNo": 19607933
+}
+```
+
+Ok, the CLI is working. Lets now use it to generate a new address.
+
 ## 4. Generating an New Address
 
-WIP - Don't do this just yet.
+First, we need to create a few output directories.
 
 ### Create a few output directories 
 
