@@ -67,7 +67,7 @@ $ cardano-cli query tip --mainnet
 
 Ok, the CLI is working. Lets now use it to generate a new address.
 
-## 4. Generating an New Address
+## 4. Generating a New Payment Address
 
 First, we need to create a few output directories.
 
